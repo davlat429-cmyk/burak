@@ -1,9 +1,6 @@
-console.log("Boshlandi")
+import dotenv from 'dotenv';
+dotenv.config();
 
-const person: string = "Jayce";
-const count: number = 100;
+console.log("PORT:",process.env.PORT);
 
-import moment from "moment";
-
-const hozirgiVaqt = moment().format("YYYY MM DD");
-console.log(hozirgiVaqt);
+console.log("MONGO_URL:", process.env.MONGO_URL)
