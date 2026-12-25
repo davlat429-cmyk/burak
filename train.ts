@@ -1,18 +1,18 @@
 console.log("lets train")
 //TASK M
-let getSquareNumbers = function(numbers:number[]) {
-    let arr = []
-    for(let index = 0; index < numbers.length; index++){
+// let getSquareNumbers = function(numbers:number[]) {
+//     let arr = []
+//     for(let index = 0; index < numbers.length; index++){
 
-    arr.push({
-        number: numbers[index],
-        square: numbers[index] * numbers[index]
-        })
-    } 
-    return arr
-} 
-let result = getSquareNumbers([1,2,3])
-console.log('natija', result)
+//     arr.push({
+//         number: numbers[index],
+//         square: numbers[index] * numbers[index]
+//         })
+//     } 
+//     return arr
+// } 
+// let result = getSquareNumbers([1,2,3])
+// console.log('natija', result)
 
 
 // // TASK L
