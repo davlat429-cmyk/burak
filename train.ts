@@ -88,3 +88,16 @@ console.log('natija2:', result2)
 //     this.firstName = firstName;
 //     }
 //}
+
+
+/*. PROJECT STANDARDS:
+    -Logging standards by morgan
+    -Naming standards
+         function, method, variable => CAMEL    goHome
+         class = PASCAL                         MemberService
+         folder => KEBAB                        router-admin
+         css => SNAKE                           button_style
+    
+    
+    -ERROR handling
+*/
