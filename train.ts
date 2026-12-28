@@ -1,22 +1,35 @@
 console.log("lets train")
+//TASL O
+    function calculateSumofNumbers(arr: any[]): number {
+        let count = 0
+        for (let index = 0; index < arr.length; index++) {
+            if (typeof arr[index] === "number") {
+                count += arr[index];
+            }
+        }
+        return count
+    }
+    const result = calculateSumofNumbers(["10", 10, {son: 46}, true, 5])
+    console.log("natija:", result)
+
 
 //TASK N
-const palindromCheck = function(word:string){
-    let reverse = ""
-    for (let index = word.length -1; index >= 0; index--){
-        reverse += word[index];
-    }
-    if(reverse === word ){
-       return true;
-    } else { 
-        return false
-    };
-}
-const result = palindromCheck("dad")
-const result2 = palindromCheck("mother")
+// const palindromCheck = function(word:string){
+//     let reverse = ""
+//     for (let index = word.length -1; index >= 0; index--){
+//         reverse += word[index];
+//     }
+//     if(reverse === word ){
+//        return true;
+//     } else { 
+//         return false
+//     };
+// }
+// const result = palindromCheck("dad")
+// const result2 = palindromCheck("mother")
 
-console.log('natija:', result)
-console.log('natija2:', result2)
+// console.log('natija:', result)
+// console.log('natija2:', result2)
 
 
 
