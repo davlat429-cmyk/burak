@@ -1,16 +1,26 @@
 console.log("lets train")
-//TASL O
-    function calculateSumofNumbers(arr: any[]): number {
-        let count = 0
-        for (let index = 0; index < arr.length; index++) {
-            if (typeof arr[index] === "number") {
-                count += arr[index];
-            }
-        }
-        return count
+// TASK P
+function objecttoArray (obj: any): any[] {
+    let arr = [];
+    for (let key in obj) {
+        arr.push([key, obj[key]]);
     }
-    const result = calculateSumofNumbers(["10", 10, {son: 46}, true, 5])
-    console.log("natija:", result)
+    return arr
+}
+const result = objecttoArray({a: 10, b: 20})
+console.log(result)
+//TASK O
+    // function calculateSumofNumbers(arr: any[]): number {
+    //     let count = 0
+    //     for (let index = 0; index < arr.length; index++) {
+    //         if (typeof arr[index] === "number") {
+    //             count += arr[index];
+    //         }
+    //     }
+    //     return count
+    // }
+    // const result = calculateSumofNumbers(["10", 10, {son: 46}, true, 5, 8])
+    // console.log("natija:", result)
 
 
 //TASK N

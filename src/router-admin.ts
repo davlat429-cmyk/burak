@@ -6,7 +6,7 @@ routerAdmin.get("/", restaurantController.goHome);
 
 routerAdmin
 .get("/login",  restaurantController.goLogin)
-.post("/login/process",  restaurantController.processLogin);
+.post("/login/",  restaurantController.processLogin);
 
 
 routerAdmin
