@@ -1,14 +1,21 @@
 console.log("lets train")
-// TASK P
-function objecttoArray (obj: any): any[] {
-    let arr = [];
-    for (let key in obj) {
-        arr.push([key, obj[key]]);
-    }
-    return arr
-}
-const result = objecttoArray({a: 10, b: 20})
+//TASK Q
+ function hasProperty (obj:any, property: any) {
+    return property in obj
+};
+const result = hasProperty({ name: "BMW" }, "name")
 console.log(result)
+
+// TASK P
+// function objecttoArray (obj: any): any[] {
+//     let arr = [];
+//     for (let key in obj) {
+//         arr.push([key, obj[key]]);
+//     }
+//     return arr
+// }
+// const result = objecttoArray({a: 10, b: 20})
+// console.log(result)
 //TASK O
     // function calculateSumofNumbers(arr: any[]): number {
     //     let count = 0
