@@ -1,0 +1,1 @@
+console.log("frontEnd JAVAscript ishga tushdi")
